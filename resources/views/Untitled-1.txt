@@ -1,0 +1,2 @@
+git config --global user.email "68160365@go.buu.ac.th"
+git config --global user.name "Waralee Pimpak"
