@@ -7,8 +7,9 @@
     <title>Workshop HTML - FORM</title>
 
     <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&display=swap');
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Anuphan", sans-serif;
             margin: 30px;
             background-color: rgb(4, 139, 65);
         }
@@ -47,8 +48,8 @@
         }
 
         textarea {
-            width: 440px;
-            height: 200px;
+            width: 300px;
+            height: 50px;
             font-size: 20px;
             resize: both;
         }
